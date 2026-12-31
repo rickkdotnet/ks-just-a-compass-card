@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "apiVersion": 1,
+  "id": "ks-wind-compass",
+  "name": "Just a Compass Card",
+  "version": "0.2.0",
+  "minAndroidSdk": 26,
+  "minAppVersion": "2026.12.45",
+  "entryClass": "local.compass.CompassPlugin",
+  "description": "A native compass for any Home Assistant bearing, heading or azimuth.",
+  "author": "Rick Klaassen",
+  "license": "Apache-2.0",
+  "capabilities": [
+    "dashboard.card"
+  ],
+  "dashboard": {
+    "cards": [
+      {
+        "key": "compass",
+        "name": "Just a Compass Card",
+        "description": "Show a bearing from an entity state or attribute.",
+        "icon": "mdi:compass-outline",
+        "group": "information",
+        "template": "cards/compass.json",
+        "size": {
+          "columns": 6,
+          "rows": 4
+        },
+        "settings": [
+          {
+            "key": "entity",
+            "type": "entity",
+            "name": "Bearing entity"
+          },
+          {
+            "key": "speed",
+            "type": "entity",
+            "name": "Secondary value entity (optional)"
+          },
+          {
+            "key": "card_title",
+            "type": "text",
+            "name": "Title"
+          },
+          {
+            "key": "needle_color",
+            "type": "color",
+            "name": "Arrow color"
+          },
+          {
+            "key": "bearing_attribute",
+            "type": "text",
+            "name": "Bearing attribute (optional)",
+            "placeholder": "For example: azimuth"
+          },
+          {
+            "key": "arrow_direction",
+            "type": "select",
+            "name": "Arrow direction",
+            "default": "outward",
+            "options": [
+              {
+                "value": "outward",
+                "label": "Outward \u00b7 points toward bearing"
+              },
+              {
+                "value": "inward",
+                "label": "Inward \u00b7 comes from bearing"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "icon": "icon.png"
+}

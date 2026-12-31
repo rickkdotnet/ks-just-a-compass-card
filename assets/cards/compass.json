@@ -1,0 +1,423 @@
+{
+  "type": "box",
+  "padding": 10,
+  "child": {
+    "type": "column",
+    "fill": true,
+    "align": "stretch",
+    "gap": 4,
+    "let": {
+      "raw": "=num(config.bearing_attribute ? attr(config.entity,config.bearing_attribute) : entity.state)",
+      "bearing": "=entity.unavailable || raw == null ? null : ((raw % 360) + 360) % 360",
+      "speed": "=config.speed ? num(state(config.speed)) : null",
+      "points": "=['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW']"
+    },
+    "children": [
+      {
+        "type": "text",
+        "text": "=config.card_title || 'Compass'",
+        "weight": "semibold",
+        "size": "=size.name"
+      },
+      {
+        "type": "vector",
+        "flex": 1,
+        "view_box": [
+          200,
+          200
+        ],
+        "ops": [
+          {
+            "type": "circle",
+            "cx": 100,
+            "cy": 100,
+            "r": 74,
+            "stroke": "skin.muted",
+            "width": 1.5
+          },
+          {
+            "type": "group",
+            "rotate": 0.0,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 34,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 22.5,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 45.0,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 67.5,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 90.0,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 34,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 112.5,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 135.0,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 157.5,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 180.0,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 34,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 202.5,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 225.0,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 247.5,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 270.0,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 34,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 292.5,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 315.0,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "rotate": 337.5,
+            "origin": [
+              100,
+              100
+            ],
+            "ops": [
+              {
+                "type": "line",
+                "x1": 100,
+                "x2": 100,
+                "y1": 26,
+                "y2": 30,
+                "stroke": "skin.muted",
+                "width": 1.5
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": 100,
+            "y": 14,
+            "text": "N",
+            "size": 15,
+            "fill": "skin.primary",
+            "align": "center",
+            "baseline": "middle"
+          },
+          {
+            "type": "text",
+            "x": 187,
+            "y": 100,
+            "text": "E",
+            "size": 14,
+            "fill": "skin.muted",
+            "align": "center",
+            "baseline": "middle"
+          },
+          {
+            "type": "text",
+            "x": 100,
+            "y": 186,
+            "text": "S",
+            "size": 14,
+            "fill": "skin.muted",
+            "align": "center",
+            "baseline": "middle"
+          },
+          {
+            "type": "text",
+            "x": 13,
+            "y": 100,
+            "text": "W",
+            "size": 14,
+            "fill": "skin.muted",
+            "align": "center",
+            "baseline": "middle"
+          },
+          {
+            "type": "group",
+            "rotate": "=bearing",
+            "origin": [
+              100,
+              100
+            ],
+            "visible": "=bearing != null",
+            "ops": [
+              {
+                "type": "poly",
+                "points": "=config.arrow_direction == 'inward' ? [100,53,92,42,97,42,97,35,103,35,103,42,108,42] : [100,35,92,46,97,46,97,53,103,53,103,46,108,46]",
+                "closed": true,
+                "fill": "=config.needle_color || skin.primary"
+              }
+            ]
+          },
+          {
+            "type": "text",
+            "x": 100,
+            "y": 93,
+            "text": "=bearing == null ? '—' : points[floor((bearing + 11.25)/22.5) % 16] + '  ' + str(floor(bearing)) + '°'",
+            "size": 22,
+            "fill": "skin.primary",
+            "align": "center",
+            "baseline": "middle"
+          },
+          {
+            "type": "text",
+            "x": 100,
+            "y": 119,
+            "text": "=speed == null ? '' : str(speed) + ' ' + (attr(config.speed,'unit_of_measurement') ?? '')",
+            "size": 15,
+            "fill": "skin.muted",
+            "align": "center",
+            "baseline": "middle"
+          }
+        ]
+      }
+    ]
+  }
+}
