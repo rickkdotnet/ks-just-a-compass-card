@@ -14,12 +14,27 @@
     },
     "children": [
       {
-        "type": "text",
-        "text": "=config.card_title || 'Compass'",
-        "weight": "semibold",
-        "size": "=size.name * clamp(num(config.title_size) ?? 100, 50, 200) / 100",
-        "color": "=config.title_color || skin.text",
-        "max_lines": 1
+        "type": "row",
+        "fill": true,
+        "gap": 8,
+        "children": [
+          {
+            "type": "text",
+            "text": "=config.card_title || 'Compass'",
+            "weight": "semibold",
+            "size": "=size.name * clamp(num(config.title_size) ?? 100, 50, 200) / 100",
+            "color": "=config.title_color || skin.text",
+            "max_lines": 1,
+            "flex": 1
+          },
+          {
+            "type": "icon",
+            "icon": "=entity.icon || card.icon || 'mdi:compass-outline'",
+            "size": 20,
+            "color": "skin.muted",
+            "visible": "=config.show_entity_icon != false && config.entity != null && config.entity != ''"
+          }
+        ]
       },
       {
         "type": "vector",
