@@ -26,6 +26,8 @@ The plugin ID is `ks-wind-compass`. The native card type is `plugin:ks-wind-comp
 
 6. Turn off **Show entity icon** to hide the bearing entity’s icon in the top-right corner. The icon is on by default. Use **Icon override** to select a different icon, or leave it empty to use the entity’s icon.
 
+7. Adjust **Header padding (px)** to set the top and side spacing around the title and icon. The default (`-1`) uses the same theme-scaled inset as the native Mini graph. Choose `0` to `40` for fixed logical pixels. This does not change the compass drawing’s own padding.
+
 | Example | Bearing entity | Bearing attribute | Arrow direction | Secondary value |
 | --- | --- | --- | --- | --- |
 | Wind direction | Your wind direction sensor | Leave blank | Inward | Your wind speed sensor |
