@@ -17,7 +17,9 @@
         "type": "text",
         "text": "=config.card_title || 'Compass'",
         "weight": "semibold",
-        "size": "=size.name"
+        "size": "=size.name * clamp(num(config.title_size) ?? 100, 50, 200) / 100",
+        "color": "=config.title_color || skin.text",
+        "max_lines": 1
       },
       {
         "type": "vector",
