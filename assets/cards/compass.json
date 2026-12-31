@@ -29,10 +29,10 @@
           },
           {
             "type": "icon",
-            "icon": "=entity.icon || card.icon || 'mdi:compass-outline'",
+            "icon": "=config.icon_override || entity.icon || card.icon || 'mdi:compass-outline'",
             "size": 20,
             "color": "skin.muted",
-            "visible": "=config.show_entity_icon != false && config.entity != null && config.entity != ''"
+            "visible": "=config.show_entity_icon != false && (config.icon_override || (config.entity != null && config.entity != ''))"
           }
         ]
       },

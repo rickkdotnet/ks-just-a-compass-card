@@ -3,7 +3,7 @@
   "apiVersion": 1,
   "id": "ks-wind-compass",
   "name": "Just a Compass Card",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "minAndroidSdk": 26,
   "minAppVersion": "2026.12.45",
   "entryClass": "local.compass.CompassPlugin",
@@ -47,6 +47,11 @@
             "type": "switch",
             "name": "Show entity icon",
             "default": true
+          },
+          {
+            "key": "icon_override",
+            "type": "icon",
+            "name": "Icon override"
           },
           {
             "key": "title_color",

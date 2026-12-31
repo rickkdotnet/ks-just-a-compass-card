@@ -24,7 +24,7 @@ The plugin ID is `ks-wind-compass`. The native card type is `plugin:ks-wind-comp
 4. Optionally select a **Secondary value entity**. The card displays its numeric state and unit below the bearing.
 5. Optionally set a **Title**, **Title color**, **Title size (%)**, or **Arrow color**. The title defaults to “Compass” and uses the theme’s text color and size. Title size ranges from 50% to 200% of the default. The arrow uses the theme’s primary color unless you set an override.
 
-6. Turn off **Show entity icon** to hide the bearing entity’s icon in the top-right corner. The icon is on by default.
+6. Turn off **Show entity icon** to hide the bearing entity’s icon in the top-right corner. The icon is on by default. Use **Icon override** to select a different icon, or leave it empty to use the entity’s icon.
 
 | Example | Bearing entity | Bearing attribute | Arrow direction | Secondary value |
 | --- | --- | --- | --- | --- |
